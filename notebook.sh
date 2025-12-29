@@ -1,5 +1,9 @@
+#!/usr/bin/env bash
+
 # ─────────────────────────────────────────────
-# NOTEBOOK
+# notebook.sh
+# internal logic of the notebook
+# HIST_TMP + LOG_TMP + rebuilding MD
 # ─────────────────────────────────────────────
 
 _NOTEBOOK_STATE="$HOME/.notebook_state"
